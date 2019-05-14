@@ -88,6 +88,8 @@ Add the command to be executed upon startup by adding the following line before 
 
 `/usr/bin/GPSTimeUpdate`
 
+## Final Configurations
+
 Add the following file to configure Kismet to start automatically on boot
 
 `sudo vi /etc/init.d/kismet`
