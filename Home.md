@@ -1,0 +1,1 @@
+This wiki can be used to build out a WarPi (not a term I came up with), essentially a Raspberry Pi with an additional antennae that can be used for assessing wireless security.
