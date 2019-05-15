@@ -26,6 +26,8 @@ Alternatively, you can use the following to compile the package from source:
 
 `cd aircrack-ng-1.3`
 
+`./configure --with-experimental`
+
 `sudo make`
 
 `sudo make install`
