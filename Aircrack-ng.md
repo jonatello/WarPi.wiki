@@ -24,7 +24,7 @@ Alternatively, you can use the following to compile the package from source:
 
 `tar -xvf aircrack-ng-1.3.tar.gz`
 
-`cd aircrack-ng-1.3.tar.gz`
+`cd aircrack-ng-1.3`
 
 `sudo make`
 
