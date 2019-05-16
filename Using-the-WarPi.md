@@ -32,7 +32,7 @@ Put the wireless card into monitor mode (replace wlan1 appropriately)
 
 This should create a new interface called 'wlan1mon', verified via ifconfig
 
-To view the networks detected use the following
+To view the networks detected use the following. You can also specify a specific channel to watch with the "-c" parameter
 
 `sudo airodump-ng wlan1mon`
 
